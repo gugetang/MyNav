@@ -4,12 +4,11 @@ services:
     image: ghcr.io/gugetang/mynav:latest
     container_name: mynav
     ports:
-      - "3005:3005"
+      - "5555:5555"
     volumes:
       - mynav-data:/data
-    # 如需修改端口，取消下面两行的注释，并同步修改 ports 映射：
-    # environment:
-    #   - MYNAV_PORT=3005
+    environment:
+      - MYNAV_PORT=5555
     restart: unless-stopped
 
 volumes:

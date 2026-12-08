@@ -66,7 +66,7 @@ func spaHandler(fsys fs.FS) http.Handler {
 }
 
 func main() {
-	port := envOr("MYNAV_PORT", "3005")
+	port := envOr("MYNAV_PORT", "5555")
 	if _, err := strconv.Atoi(port); err != nil {
 		log.Fatalf("invalid MYNAV_PORT %q: %v", port, err)
 	}

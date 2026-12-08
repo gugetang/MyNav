@@ -22,16 +22,16 @@ cd MyNav
 docker compose up -d --build
 ```
 
-打开 http://localhost:3005，首次运行按页面提示创建管理员账号即可使用。
+打开 http://localhost:5555，首次运行按页面提示创建管理员账号即可使用。
 
 ## 配置
 
 | 环境变量 | 默认值 | 说明 |
 | --- | --- | --- |
-| `MYNAV_PORT` | `3005` | 服务监听端口 |
+| `MYNAV_PORT` | `5555` | 服务监听端口 |
 | `MYNAV_DATA_DIR` | `/data`（Docker 内） | 数据目录，数据库文件位于 `<数据目录>/mynav.db` |
 
-数据通过命名卷 `mynav-data` 持久化到 `/data`。修改端口时，同步修改 `docker-compose.yml` 中的端口映射和 `MYNAV_PORT`（文件内有注释说明）。
+数据通过命名卷 `mynav-data` 持久化到 `/data`。修改端口时，同步修改 `docker-compose.yml` 中的端口映射和 `MYNAV_PORT`。
 
 ## 升级
 
