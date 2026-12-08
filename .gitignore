@@ -1,0 +1,10 @@
+node_modules/
+frontend/dist/
+frontend/node_modules/
+data/
+*.db
+*.db-wal
+*.db-shm
+.env
+/mynav
+/tmp
